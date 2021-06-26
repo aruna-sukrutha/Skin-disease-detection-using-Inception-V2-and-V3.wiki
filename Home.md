@@ -1,0 +1,16 @@
+- We implemented a method that uses computer vision based techniques that identifies number of dermatological skin diseases.
+- We’ve obtained several symptoms of different kinds of skin diseases and trained them using combination of different machine learning and classifier algorithms on the datasets collected
+- When we upload a picture then it’ll show the skin disease type based on trained datasets with accuracy more than 95%
+- Techniques used : 1. Image processing 2. ML algorithms
+- Existing algorithms identify 1-2/9 diseases are detected with 80% accuracy
+- We’ve used Keras, Tensor flow
+- Modules: 1. Image augmentation 2. Pre-processing 3. Feature extraction 4. Trainer module 5. Transfer learning
+- Design Phase and validation phase
+- Dataset collection: we’ve collected 20k datasets of skin disease images related to 3 skin diseases ( Bullous, cellulus, urticaria) and trained 1000 images. Datasets publicly available: Compaq, sigal, dB-skin, TDSD
+- Image augmentation: training more number of images per class for that disease increases accuracy
+- Pre-processing: we’ll uniformly processes all types of images to one common image format, we’ve taken .jpg
+- Feature extraction: 3 kinds of features- pixel level, middle level, higher level . Higher level can be classified easily by humans as well. But middle and pixel level can be classified based on algorithm based on edges, points, curves etc which gives more accuracy.
+- Trainer module: logistic regression, random forest are used for classification. The features extracted in the previous module are prepared. Features that are extracted will be trained. Classification algorithms will compare score of input image against each class and picks the closest score.
+- Module 1 : Inception V3, Logistic Regression
+- Module 2 : Inception resnet V2, Random forest
+- Module 3 : mobile net , linear discriminative analysis
